@@ -4,6 +4,8 @@ Doc: https://flutter.dev/docs/get-started/install/macos
 
 # TL;DR
 
+### Android install
+
 1) Download Android Studio (3.4): https://developer.android.com/studio
 
 2) Install Android Studio (Open and follow instructions)
