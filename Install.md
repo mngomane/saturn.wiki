@@ -30,6 +30,10 @@ Error:
 
 Fix:
 
+    Go on: **Android Studio > Configure > Plugins**<br />
+    enter: Flutter<br />
+    Install
+
 https://medium.com/flutterpub/installing-flutter-in-android-studio-ec135911ceea
 
 Error:
