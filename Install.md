@@ -12,11 +12,13 @@ Doc: https://flutter.dev/docs/get-started/install/macos
 
 3) Install last SDK platforms (Android 9.0) :
 
-    On tab: **Android Studio > Configure > SDK Manager > Appearance & Behavior > System Settings > Android SDK > SDK Platforms**<br />
-    Choose: Android 9.0 (Pie)<br />
-    On tab: **Android Studio > Configure > SDK Manager > Appearance & Behavior > System Settings > Android SDK > SDK Tools**<br />
-    Choose: NDK<br />
-    Apply
+```
+On tab: Android Studio > Configure > SDK Manager > Appearance & Behavior > System Settings > Android SDK > SDK Platforms
+Choose: Android 9.0 (Pie)
+On tab: Android Studio > Configure > SDK Manager > Appearance & Behavior > System Settings > Android SDK > SDK Tools
+Choose: NDK
+Apply
+```
 
 4) Check your install : `flutter doctor`
 
@@ -30,9 +32,11 @@ Error:
 
 Fix:
 
-    Go on: **Android Studio > Configure > Plugins**<br />
-    enter: Flutter<br />
-    Install
+```
+Go on: Android Studio > Configure > Plugins
+enter: Flutter
+Install
+```
 
 https://medium.com/flutterpub/installing-flutter-in-android-studio-ec135911ceea
 
